@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-proxy-fix",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Launch Antigravity on Windows through an existing local HTTP proxy.",
+  "type": "module",
+  "bin": {
+    "antigravity-proxy-fix": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "windows.ps1"
+  ],
+  "scripts": {
+    "fix": "node ./cli.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "os": ["win32"],
+  "packageManager": "pnpm@12.24.0"
+}
