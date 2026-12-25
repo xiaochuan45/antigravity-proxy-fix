@@ -9,6 +9,7 @@
   },
   "files": [
     "cli.mjs",
+    "diagnose.mjs",
     "windows.ps1"
   ],
   "scripts": {
